@@ -8,7 +8,7 @@ layout: default
 
 The 27th international meeting of the Genomic Standards Consortium will be held in Guarujá, Brazil. Taking place during the week of 28-30th July.
 
-The conference website is available [here]([https://genomicsstandardsconsortium.github.io/GSC24-Tucson/](https://genomicsstandardsconsortium.github.io/GSC27-Brazil/)).
+The conference website is available [here](https://genomicsstandardsconsortium.github.io/GSC27-Brazil/).
 
 
 The GSC 2027 annual meeting will be located in Hotel Casa Grande, Guarujá, Brazil, July 28-30, 2027.
